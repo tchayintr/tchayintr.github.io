@@ -1,12 +1,12 @@
 ---
 title: "Resume"
 permalink: /resume/
-date: 2026-08-13
+date: 2026-11-14
 ---
 
 # Resume
 
-The current version, updated August 2026:
+The current version, updated November 2026:
 [Download PDF](/assets/files/thodsaporn-chayintr-resume.pdf)
 
 In brief: I am Chief AI Officer at [iApp Technology](https://iapp.co.th/) in Bangkok and

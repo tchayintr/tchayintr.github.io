@@ -8,7 +8,7 @@ description: "Thodsaporn Chay-intr — Chief AI Officer at iApp Technology, Bang
 
 <p>I hold a doctorate from Institute of Science Tokyo (formerly Tokyo Institute of Technology), where I worked on character-based word segmentation in the Okumura&ndash;Funakoshi Lab. I also contribute serving benchmarks to <a href="https://thaillm.or.th">ThaiLLM</a>, Thailand's sovereign language model programme, and consult informally on its inference serving.</p>
 
-<p>The record is public: Tech Collective named iApp a <a href="https://techcollectivesea.com/2026/07/15/ai-startups-in-thailand/">top-five AI startup in Thailand</a> in 2026, our face anti-spoofing holds an iBeta Level&nbsp;1 certification, and the models and papers are on <a href="https://open.iapp.co.th">open.iapp.co.th</a> and <a href="https://arxiv.org/abs/2504.01789">arXiv</a>.</p>
+<p>The record is public: Tech Collective named iApp a <a href="https://techcollectivesea.com/2026/07/15/ai-startups-in-thailand/">top-five AI startup in Thailand</a> in 2026, our face anti-spoofing holds an iBeta Level&nbsp;1 certification, and the models and papers are on <a href="https://open.iapp.co.th">open.iapp.co.th</a>, <a href="https://openthai.ai">openthai.ai</a>, and <a href="https://arxiv.org/abs/2504.01789">arXiv</a>.</p>
 
 <p class="actions"><a href="/assets/files/thodsaporn-chayintr-resume.pdf">Download r&eacute;sum&eacute;</a> <span aria-hidden="true">&middot;</span> <a href="/models/">Open models</a> <span aria-hidden="true">&middot;</span> <a href="mailto:t.chayintr@gmail.com">Email me</a></p>
 
@@ -23,7 +23,11 @@ description: "Thodsaporn Chay-intr — Chief AI Officer at iApp Technology, Bang
 
   <p><b>CIBbot</b> <span class="date">(2026)</span> &mdash; I led CIBbot, a legal-advice and incident-reporting assistant we built for the Royal Thai Police's Central Investigation Bureau. It runs fully air-gapped over seven bureau archives and answers with 96.6% retrieval accuracy on a 208-item legal evaluation. It was <a href="https://mgronline.com/crime/detail/9690000058583">launched at CIB headquarters</a> with the National Research Council, and you can <a href="https://cib.go.th/CIBbot">try it</a>.</p>
 
-  <p><b>one.iapp.co.th and open.iapp.co.th</b> <span class="date">(2026)</span> &mdash; I led both of iApp's public faces. <a href="https://one.iapp.co.th">One</a> sells our text, voice, and vision APIs; <a href="https://open.iapp.co.th">open</a> gives models away under Apache-2.0, including Chinda LLM 4B, ChindaMT, and the ChindaTTS voices.</p>
+  <p><b>OpenThai 2.0 OCR</b> <span class="date">(2026)</span> &mdash; Open-weight Thai document readers, co-built with my OpenThai Lab. <a href="https://huggingface.co/iapp/OpenThai2.0-OCR-Markdown">OCR-Markdown</a> (0.63B) scores 95.2 on Thai document tables against 91.6 for Typhoon OCR 2B, a model three times its size, and drew more than 9,400 downloads in its first five days. <a href="https://huggingface.co/iapp/OpenThai2.0-OCR-Text">OCR-Text</a> is a 1M-parameter model that runs on a CPU at 0.39 seconds a page and beats Google Cloud Vision on printed Thai, 87.8 against 83.6.</p>
+
+  <p><b>OpenThai 2.0 ASR</b> <span class="date">(2026)</span> &mdash; <a href="https://huggingface.co/iapp/OpenThai2.0-ASR-Streaming">Streaming Thai speech recognition</a> on NVIDIA Nemotron, co-built with my OpenThai Lab from 12,373 hours of Thai speech. At 560&nbsp;ms latency it makes 25% fewer errors than Typhoon ASR on FLEURS (8.47 against 11.28 CER), and one H100 serves about 20 live streams.</p>
+
+  <p><b>open.iapp.co.th and openthai.ai</b> <span class="date">(2026)</span> &mdash; I led <a href="https://open.iapp.co.th">open.iapp.co.th</a>, which gives iApp's models away under Apache-2.0, including Chinda LLM 4B, ChindaMT, and the ChindaTTS voices. The OpenThai family lives on <a href="https://openthai.ai">openthai.ai</a>, launched with AIEAT: ten open models from 1M to 72B parameters, from LLMs to OCR and speech.</p>
 
   <p><b>Certified biometric liveness</b> <span class="date">(2024)</span> &mdash; I led our dual-stage face anti-spoofing work, which passed iBeta Level&nbsp;1 Presentation Attack Detection testing with a 0% attack presentation classification error rate. We have since extended it to passive deepfake screening for banking.</p>
 
@@ -35,6 +39,8 @@ description: "Thodsaporn Chay-intr — Chief AI Officer at iApp Technology, Bang
 <section id="news">
   <h2>News</h2>
   <ul class="news">
+    <li><span class="date">Nov 2026</span> &mdash; Released <a href="https://huggingface.co/iapp/OpenThai2.0-OCR-Markdown">OpenThai 2.0 OCR-Markdown</a>, <a href="https://huggingface.co/iapp/OpenThai2.0-OCR-Text">OCR-Text</a>, and <a href="https://huggingface.co/iapp/OpenThai2.0-ASR-Streaming">ASR-Streaming</a> open-weight: Thai document reading and real-time Thai speech recognition. The ASR launch was <a href="https://www.thansettakij.com/technology/ai/673706">covered by Thansettakij</a>.</li>
+    <li><span class="date">Sep 2026</span> &mdash; <a href="https://huggingface.co/iapp/OpenThai-SystemOne">OpenThai SystemOne</a> released: a 0.8B Thai decision model that scores answer options instead of writing text. NECTEC has since <a href="https://huggingface.co/nectec/pathumma-crossborder-guardrail">fine-tuned it</a> into a guardrail model.</li>
     <li><span class="date">Sep 2026</span> &mdash; <a href="https://iapp.co.th/blog/chindamt-launch">ChindaMT is now hosted as a translation service</a>, alongside open 4B, 2B, and 0.8B models. Its paper was <a href="https://arxiv.org/abs/2609.34770">accepted at AACL-IJCNLP 2026</a>, main conference.</li>
     <li><span class="date">Sep 2026</span> &mdash; OpenThai 2.0 Legal <a href="https://www.thansettakij.com/technology/ai/669542">went live on TH-AI Passport</a>, the Ministry of Digital Economy and Society&rsquo;s national AI programme, on its AiPASS platform.</li>
     <li><span class="date">Sep 2026</span> &mdash; <a href="https://huggingface.co/iapp/openthai2.0-qwen3.8-27b">OpenThai 2.0 27B</a> released open-weight: a general-purpose Thai LLM on Qwen3.8-27B, beating its base on 14 of 16 benchmarks.</li>
