@@ -1,12 +1,13 @@
 ---
 title: "Publications"
 permalink: /pubs/
-date: 2026-08-13
+date: 2026-11-17
 ---
 
 # Publications
 
 ## Preprints
+- **LATTE-WordSeg-Lite: Multi-Granularity Thai Word Segmentation on a CPU, with a Reproducible Benchmark** <br> Thodsaporn Chay-intr, Kobkrit Viriyayudhakorn, Thanaruk Theeramunkong <br> *arXiv, 2026* <br> [paper](https://arxiv.org/abs/2611.21300) [model](https://huggingface.co/iapp/OpenThai2.0-LATTE-WordSeg-Lite) [benchmark](https://huggingface.co/datasets/iapp/OpenThai2.0-WordSeg-Benchmark)
 - **SiamGPT: Quality-First Fine-Tuning for Stable Thai Text Generation** <br> Thittipat Pairatsuppawat, Abhibhu Tachaapornchai, Paweekorn Kusolsomboon, Chutikan Chaiwong, Thodsaporn Chay-intr, Kobkrit Viriyayudhakorn, Nongnuch Ketui, Aslan B. Wong <br> *arXiv, 2025* <br> [paper](https://arxiv.org/abs/2512.19455)
 - **OpenThaiGPT 1.6 and R1: Thai-Centric Open Source and Reasoning Large Language Models** <br> Sumeth Yuenyong, Thodsaporn Chay-intr, Kobkrit Viriyayudhakorn <br> *arXiv, 2025* <br> [paper](https://arxiv.org/abs/2504.01789)
 - **LLaVAC: Fine-tuning LLaVA as a Multimodal Sentiment Classifier** <br> Thodsaporn Chay-intr, Yujun Chen, Kobkrit Viriyayudhakorn, Thanaruk Theeramunkong <br> *arXiv, 2025* <br> [paper](https://arxiv.org/abs/2502.02938) [code](https://github.com/tchayintr/llavac)

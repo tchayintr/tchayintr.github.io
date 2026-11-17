@@ -1,7 +1,7 @@
 ---
 title: "Resume"
 permalink: /resume/
-date: 2026-11-14
+date: 2026-11-17
 ---
 
 # Resume

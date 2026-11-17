@@ -1,7 +1,7 @@
 ---
 title: "Models"
 permalink: /models/
-date: 2026-11-14
+date: 2026-11-17
 ---
 
 # Open models
@@ -9,6 +9,10 @@ date: 2026-11-14
 Models my team and I have released, free to download and run. They live on
 [open.iapp.co.th](https://open.iapp.co.th) and [openthai.ai](https://openthai.ai); weights are on Hugging Face.
 
+- **OpenThai 2.0 LATTE-WordSeg-Lite** — Thai word segmentation on a CPU: 1.17M parameters, compounds, words,
+  and morphemes in one pass, trained only on data licensed for commercial use. Highest average word F1 of twelve
+  Thai segmenters on seven test sets, and 23 times as fast as DeepCut. CC BY-SA 4.0 model, Apache-2.0 code.
+  [Weights](https://huggingface.co/iapp/OpenThai2.0-LATTE-WordSeg-Lite) · [Paper](https://arxiv.org/abs/2611.21300) · [Benchmark](https://huggingface.co/datasets/iapp/OpenThai2.0-WordSeg-Benchmark)
 - **OpenThai 2.0 ASR-Streaming** — real-time Thai speech recognition on NVIDIA Nemotron (0.6B),
   with latency settable from 80 ms, OpenMDW-1.1. 25% fewer errors than Typhoon ASR on FLEURS
   (8.47 vs 11.28 CER). [Weights](https://huggingface.co/iapp/OpenThai2.0-ASR-Streaming)
@@ -37,6 +41,6 @@ Models my team and I have released, free to download and run. They live on
 - **Chinda LLM 4B** — compact Thai LLM under Apache-2.0. [open.iapp.co.th](https://open.iapp.co.th)
 - **LATTE word segmentation models** — pre-trained character-based segmenters for
   [Chinese](https://huggingface.co/yacht/latte-mc-bert-base-chinese-ws) and
-  [Thai](https://huggingface.co/yacht/latte-mc-bert-base-thai-ws), from my doctoral work.
+  [Thai](https://huggingface.co/yacht/latte-mc-bert-base-thai-ws), from my doctoral work and the basis of LATTE-WordSeg-Lite.
 
 The whole OpenThai family, with licences and use cases, is on [openthai.ai](https://openthai.ai).

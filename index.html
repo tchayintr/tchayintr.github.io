@@ -17,6 +17,8 @@ description: "Thodsaporn Chay-intr — Chief AI Officer at iApp Technology, Bang
 <section class="work" id="work">
   <h2>Work I'd point you to first</h2>
 
+  <p><b>LATTE-WordSeg-Lite</b> <span class="date">(2026)</span> &mdash; My doctoral word segmenter, <a href="https://www.jstage.jst.go.jp/article/jnlp/30/2/30_456/_article">LATTE</a>, rebuilt to run on a CPU. At 1.17M parameters it gives compounds, words, and morphemes in one pass, and it learnt only from data licensed for commercial use. On seven Thai test sets rebuilt from pinned sources, it has the highest average word F1 of the twelve segmenters compared, and on one CPU thread it runs 23 times as fast as DeepCut. There is a <a href="https://arxiv.org/abs/2611.21300">paper</a>, and the <a href="https://huggingface.co/iapp/OpenThai2.0-LATTE-WordSeg-Lite">model</a> and the <a href="https://huggingface.co/datasets/iapp/OpenThai2.0-WordSeg-Benchmark">benchmark</a> are open.</p>
+
   <p><b>OpenThai 2.0 ASR</b> <span class="date">(2026)</span> &mdash; <a href="https://huggingface.co/iapp/OpenThai2.0-ASR-Streaming">Streaming Thai speech recognition</a> on NVIDIA Nemotron, co-built with my OpenThai Lab from 12,373 hours of Thai speech. At 560&nbsp;ms latency it makes 25% fewer errors than Typhoon ASR on FLEURS (8.47 against 11.28 CER), and one H100 serves about 20 live streams.</p>
 
   <p><b>OpenThai 2.0 OCR</b> <span class="date">(2026)</span> &mdash; Open-weight Thai document readers, co-built with my OpenThai Lab. <a href="https://huggingface.co/iapp/OpenThai2.0-OCR-Markdown">OCR-Markdown</a> (0.63B) scores 95.2 on Thai document tables against 91.6 for Typhoon OCR 2B, a model three times its size, and drew more than 9,400 downloads in its first five days. <a href="https://huggingface.co/iapp/OpenThai2.0-OCR-Text">OCR-Text</a> is a 1M-parameter model that runs on a CPU at 0.39 seconds a page and beats Google Cloud Vision on printed Thai, 87.8 against 83.6.</p>
@@ -39,6 +41,7 @@ description: "Thodsaporn Chay-intr — Chief AI Officer at iApp Technology, Bang
 <section id="news">
   <h2>News</h2>
   <ul class="news">
+    <li><span class="date">Nov 2026</span> &mdash; Released <a href="https://huggingface.co/iapp/OpenThai2.0-LATTE-WordSeg-Lite">LATTE-WordSeg-Lite</a>, Thai word segmentation on a CPU, with a <a href="https://arxiv.org/abs/2611.21300">paper</a> and an <a href="https://huggingface.co/datasets/iapp/OpenThai2.0-WordSeg-Benchmark">open benchmark</a> that scores twelve Thai segmenters under one protocol.</li>
     <li><span class="date">Nov 2026</span> &mdash; Released <a href="https://huggingface.co/iapp/OpenThai2.0-OCR-Markdown">OpenThai 2.0 OCR-Markdown</a>, <a href="https://huggingface.co/iapp/OpenThai2.0-OCR-Text">OCR-Text</a>, and <a href="https://huggingface.co/iapp/OpenThai2.0-ASR-Streaming">ASR-Streaming</a> open-weight: Thai document reading and real-time Thai speech recognition. The ASR launch was <a href="https://www.thansettakij.com/technology/ai/673706">covered by Thansettakij</a>.</li>
     <li><span class="date">Sep 2026</span> &mdash; <a href="https://huggingface.co/iapp/OpenThai-SystemOne">OpenThai SystemOne</a> released: a 0.8B Thai decision model that scores answer options instead of writing text. NECTEC has since <a href="https://huggingface.co/nectec/pathumma-crossborder-guardrail">fine-tuned it</a> into a guardrail model.</li>
     <li><span class="date">Sep 2026</span> &mdash; <a href="https://iapp.co.th/blog/chindamt-launch">ChindaMT is now hosted as a translation service</a>, alongside open 4B, 2B, and 0.8B models. Its paper was <a href="https://arxiv.org/abs/2609.34770">accepted at AACL-IJCNLP 2026</a>, main conference.</li>
@@ -63,6 +66,7 @@ description: "Thodsaporn Chay-intr — Chief AI Officer at iApp Technology, Bang
 <section id="publications">
   <h2>Selected publications</h2>
   <ul class="pubs">
+    <li>LATTE-WordSeg-Lite: Multi-Granularity Thai Word Segmentation on a CPU, with a Reproducible Benchmark. <a href="https://arxiv.org/abs/2611.21300">arXiv:2611.21300</a>, 2026. <a href="https://huggingface.co/iapp/OpenThai2.0-LATTE-WordSeg-Lite">Model</a>, <a href="https://huggingface.co/datasets/iapp/OpenThai2.0-WordSeg-Benchmark">benchmark</a>.</li>
     <li>Reference-Grounded Data Curation for Instruction-Following Thai-English Machine Translation. <span class="venue">AACL-IJCNLP</span>, 2026. <a href="https://arxiv.org/abs/2609.34770">arXiv:2609.34770</a>.</li>
     <li>SiamGPT: Quality-First Fine-Tuning for Stable Thai Text Generation. <a href="https://arxiv.org/abs/2512.19455">arXiv:2512.19455</a>, 2025.</li>
     <li>OpenThaiGPT 1.6 and R1: Thai-Centric Open Source and Reasoning Large Language Models. <a href="https://arxiv.org/abs/2504.01789">arXiv:2504.01789</a>, 2025.</li>
