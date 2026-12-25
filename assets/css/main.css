@@ -46,6 +46,7 @@ hr { border: none; border-top: 1px solid var(--rule); margin: 2.4rem 0; }
 h1 { margin: 0 0 1rem; font-size: 1.75rem; font-weight: 700; line-height: 1.2; }
 header h1 { margin: 0; }
 .role { margin: .3rem 0 0; color: var(--muted); font-size: .95rem; }
+.role a { color: inherit; }
 .sitename { margin: 0; font-weight: 700; }
 .sitename a { color: var(--ink); text-decoration: none; }
 .sitename a:hover { color: var(--link); }

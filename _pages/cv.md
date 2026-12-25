@@ -5,7 +5,7 @@ date: 2026-08-14
 ---
 
 # Academic CV
-For the short version, see my [resume](/resume/). Updated August 2026.
+For the short version, see my [resume](/resume/). Updated December 2026.
 
 ## Education
 - **Doctor of Engineering**, Institute of Science Tokyo (formerly Tokyo Institute of Technology), Japan, 2019 - 2023
@@ -40,8 +40,10 @@ For the short version, see my [resume](/resume/). Updated August 2026.
 - Conference Organizing Chairs:
     - iSAI-NLP-AIoT 2025
 - Conference Session Chairs:
+    - iSAI-NLP 2026
     - iSAI-NLP-AIoT 2025
 - Conference Reviewers:
+    - iSAI-NLP 2026
     - iSAI-NLP-AIoT 2025, 2024, 2021, 2018
 - Journal Association Editor
     - Journal of Intelligent Informatics and Smart Technology (JIIST)
