@@ -1,7 +1,7 @@
 ---
 title: "Models"
 permalink: /models/
-date: 2026-11-17
+date: 2026-12-25
 ---
 
 # Open models
@@ -9,6 +9,10 @@ date: 2026-11-17
 Models my team and I have released, free to download and run. They live on
 [open.iapp.co.th](https://open.iapp.co.th) and [openthai.ai](https://openthai.ai); weights are on Hugging Face.
 
+- **OpenThai 2.0 NLP Core Lite** — seven core Thai NLP tasks in one model on a CPU: sentences, clauses, words, parts
+  of speech, dependency and constituency trees, and named entities, with 26.5M parameters. Beats the best other tool
+  on four of the seven, and runs 14 to 69 times as fast. CC BY-SA 4.0 model, Apache-2.0 code.
+  [Weights](https://huggingface.co/iapp/OpenThai2.0-NLP-Core-Lite) · [Benchmark](https://huggingface.co/datasets/iapp/OpenThai2.0-NLP-Core-Benchmark)
 - **OpenThai 2.0 LATTE-WordSeg-Lite** — Thai word segmentation on a CPU: 1.17M parameters, compounds, words,
   and morphemes in one pass, trained only on data licensed for commercial use. Highest average word F1 of twelve
   Thai segmenters on seven test sets, and 23 times as fast as DeepCut. CC BY-SA 4.0 model, Apache-2.0 code.
