@@ -6,47 +6,30 @@ date: 2026-12-25
 
 # Open models
 
-Models my team and I have released, free to download and run. They live on
-[open.iapp.co.th](https://open.iapp.co.th) and [openthai.ai](https://openthai.ai); weights are on Hugging Face.
+<p class="lead">Thai AI you can run yourself, some of it on just a CPU.</p>
 
-- **OpenThai 2.0 NLP Core Lite** — seven core Thai NLP tasks in one model on a CPU: sentences, clauses, words, parts
-  of speech, dependency and constituency trees, and named entities, with 26.5M parameters. Beats the best other tool
-  on four of the seven, and runs 14 to 69 times as fast. CC BY-SA 4.0 model, Apache-2.0 code.
-  [Weights](https://huggingface.co/iapp/OpenThai2.0-NLP-Core-Lite) · [Benchmark](https://huggingface.co/datasets/iapp/OpenThai2.0-NLP-Core-Benchmark)
-- **OpenThai 2.0 LATTE-WordSeg-Lite** — Thai word segmentation on a CPU: 1.17M parameters, compounds, words,
-  and morphemes in one pass, trained only on data licensed for commercial use. Highest average word F1 of twelve
-  Thai segmenters on seven test sets, and 23 times as fast as DeepCut. CC BY-SA 4.0 model, Apache-2.0 code.
-  [Weights](https://huggingface.co/iapp/OpenThai2.0-LATTE-WordSeg-Lite) · [Paper](https://arxiv.org/abs/2611.21300) · [Benchmark](https://huggingface.co/datasets/iapp/OpenThai2.0-WordSeg-Benchmark)
-- **OpenThai 2.1 ASR-Streaming** — real-time Thai speech recognition on NVIDIA Nemotron (0.6B),
-  with latency settable from 80 ms, OpenThai Community License. 27% fewer errors than Typhoon ASR on FLEURS
-  (8.23 vs 11.28 CER). [Weights](https://huggingface.co/iapp/OpenThai2.1-ASR-Streaming-20261202) · also
-  [Offline](https://huggingface.co/iapp/OpenThai2.1-ASR-Offline-20261212) and
-  [Edge](https://huggingface.co/iapp/OpenThai2.1-ASR-Edge-20261205)
-- **OpenThai 2.2 OCR-Markdown** — reads Thai document pages into Markdown, tables included, on
-  NVIDIA Nemotron Parse (0.63B), OpenMDW-1.1. Scores 95.0 on Thai document tables against 91.6
-  for Typhoon OCR 2B. [Weights](https://huggingface.co/iapp/OpenThai2.2-OCR-Markdown-20261127)
-- **OpenThai 2.2 OCR-Text** — a 2M-parameter (about 8 MB) Thai OCR that runs on a CPU at 0.39 s
-  a page and beats Typhoon OCR 0.8B on printed Thai and English (88.2 vs 85.1). Apache-2.0.
-  [Weights](https://huggingface.co/iapp/OpenThai2.2-OCR-Text-20261127)
-- **OpenThai SystemOne** — a 0.8B Thai decision model that scores answer options instead of
-  writing text, for routing and guardrails. Apache-2.0; NECTEC later built
-  [its own guardrail](https://huggingface.co/nectec/pathumma-crossborder-guardrail) on top of it.
-  [Weights](https://huggingface.co/iapp/OpenThai-SystemOne)
-- **OpenThai 2.0 27B** — general-purpose Thai LLM on Qwen3.8-27B, Apache-2.0. Beats its base on 14 of
-  16 benchmarks; Thai document reading error falls 66% (0.126 vs 0.370 CER).
-  [Weights](https://huggingface.co/iapp/openthai2.0-qwen3.8-27b)
-- **OpenThai 2.0 Legal** — Thai legal LLM on Nemotron-3-Nano-30B, built with NVIDIA, BDI,
-  and AIEAT; selected for the national TH-AI Passport programme. [Weights](https://huggingface.co/iapp/openthai2.0-legal-thaillm-nemotron-3-nano-30b-a3b)
-- **ChindaMT** — Thai–English translation that follows your rules on terminology, tone, and
-  format, at 4B, 2B, and 0.8B, with the training data and evals open too. Also hosted as a
-  [translation API service](https://iapp.co.th/docs/nlp/translation/chindamt).
-  [Models](https://open.iapp.co.th/models/chindamt/) · [Paper](https://arxiv.org/abs/2609.34770), AACL-IJCNLP 2026.
-- **OpenThaiGPT 1.6 & R1** — Thai-centric open-source and reasoning LLMs. R1 (32B) beats
-  DeepSeek-R1-70B on Thai reasoning benchmarks at half the size.
-  [Paper](https://arxiv.org/abs/2504.01789) · [1.6-72B](https://huggingface.co/openthaigpt/openthaigpt-1.6-72b-instruct) · [R1-32B](https://huggingface.co/openthaigpt/openthaigpt-r1-32b-instruct)
-- **Chinda LLM 4B** — compact Thai LLM under Apache-2.0. [open.iapp.co.th](https://open.iapp.co.th)
-- **LATTE word segmentation models** — pre-trained character-based segmenters for
-  [Chinese](https://huggingface.co/yacht/latte-mc-bert-base-chinese-ws) and
-  [Thai](https://huggingface.co/yacht/latte-mc-bert-base-thai-ws), from my doctoral work and the basis of LATTE-WordSeg-Lite.
+<section class="work" id="models">
+  <p>My team and I release these models <strong>free to download</strong>. Newest first.</p>
 
-The whole OpenThai family, with licences and use cases, is on [openthai.ai](https://openthai.ai).
+  <p><b>OpenThai 2.1 ASR</b> <span class="date">(2026)</span> &mdash; <strong>27% fewer errors than Typhoon ASR</strong> on FLEURS. This is <a href="https://huggingface.co/iapp/OpenThai2.1-ASR-Streaming-20261202">streaming speech recognition</a>, with <a href="https://huggingface.co/iapp/OpenThai2.1-ASR-Offline-20261212">offline</a> and <a href="https://huggingface.co/iapp/OpenThai2.1-ASR-Edge-20261205">edge</a> versions.</p>
+
+  <p><b>NLP Core Lite</b> <span class="date">(2026)</span> &mdash; <strong>Seven Thai NLP tasks on one CPU core, 14 to 69 times as fast.</strong> The <a href="https://huggingface.co/iapp/OpenThai2.0-NLP-Core-Lite">model</a> beats the best other tool on four of them, on an open <a href="https://huggingface.co/datasets/iapp/OpenThai2.0-NLP-Core-Benchmark">benchmark</a>.</p>
+
+  <p><b>OpenThai 2.2 OCR</b> <span class="date">(2026)</span> &mdash; <strong>Better at Thai tables than a model three times its size.</strong> <a href="https://huggingface.co/iapp/OpenThai2.2-OCR-Markdown-20261127">OCR-Markdown</a> reads pages; <a href="https://huggingface.co/iapp/OpenThai2.2-OCR-Text-20261127">OCR-Text</a> needs only a CPU.</p>
+
+  <p><b>LATTE-WordSeg-Lite</b> <span class="date">(2026)</span> &mdash; <strong>The highest average word F1 of twelve Thai segmenters.</strong> The <a href="https://huggingface.co/iapp/OpenThai2.0-LATTE-WordSeg-Lite">model</a> runs on a CPU, with a <a href="https://arxiv.org/abs/2611.21300">paper</a> and <a href="https://huggingface.co/datasets/iapp/OpenThai2.0-WordSeg-Benchmark">benchmark</a>.</p>
+
+  <p><b>OpenThai SystemOne</b> <span class="date">(2026)</span> &mdash; <strong>Scores the answer options instead of writing text.</strong> NECTEC built <a href="https://huggingface.co/nectec/pathumma-crossborder-guardrail">its own guardrail</a> on this <a href="https://huggingface.co/iapp/OpenThai-SystemOne">0.8B model</a>.</p>
+
+  <p><b>OpenThai 2.0 27B</b> <span class="date">(2026)</span> &mdash; <strong>Beats its base model on 14 of 16 benchmarks.</strong> This is our <a href="https://huggingface.co/iapp/openthai2.0-qwen3.8-27b">general-purpose Thai LLM</a>.</p>
+
+  <p><b>OpenThai 2.0 Legal</b> <span class="date">(2026)</span> &mdash; <strong>On <a href="https://www.thansettakij.com/technology/ai/669542">TH-AI Passport</a>, the national AI programme.</strong> It is an <a href="https://huggingface.co/iapp/openthai2.0-legal-thaillm-nemotron-3-nano-30b-a3b">open legal model</a>, built with NVIDIA, BDI, and AIEAT.</p>
+
+  <p><b>ChindaMT</b> <span class="date">(2026)</span> &mdash; <strong>Thai&ndash;English translation that follows your rules</strong> on terms, tone, and format. There are <a href="https://open.iapp.co.th/models/chindamt/">open models</a>, a <a href="https://arxiv.org/abs/2609.34770">paper</a>, and an <a href="https://iapp.co.th/docs/nlp/translation/chindamt">API</a>.</p>
+
+  <p><b>OpenThaiGPT 1.6 &amp; R1</b> <span class="date">(2025)</span> &mdash; <strong>R1 beats DeepSeek-R1-70B on Thai maths at half the size.</strong> Get <a href="https://huggingface.co/openthaigpt/openthaigpt-r1-32b-instruct">R1</a>, <a href="https://huggingface.co/openthaigpt/openthaigpt-1.6-72b-instruct">1.6</a>, or the <a href="https://arxiv.org/abs/2504.01789">paper</a>.</p>
+
+  <p>Earlier work: <a href="https://open.iapp.co.th">Chinda LLM 4B</a>, and my doctoral word segmenters for <a href="https://huggingface.co/yacht/latte-mc-bert-base-thai-ws">Thai</a> and <a href="https://huggingface.co/yacht/latte-mc-bert-base-chinese-ws">Chinese</a>.</p>
+
+  <p>Sizes and licences are on each model&rsquo;s page. The whole OpenThai family is on <a href="https://openthai.ai">openthai.ai</a>.</p>
+</section>
