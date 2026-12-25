@@ -1,11 +1,12 @@
 /* boated.zip — one serif column, plain and classic, polished for 2026.
-   Color is spent on links only. Dark mode follows the system. */
+   Color is spent on links, project names, and the home page's opening line. Dark mode follows the system. */
 
 :root {
   --paper: #FCFCFA;
   --ink: #1C1E1E;
   --muted: #646B6D;
   --link: #33616C;
+  --accent: #0B7285;
   --rule: #DCE1E2;
 }
 @media (prefers-color-scheme: dark) {
@@ -14,6 +15,7 @@
     --ink: #E6E9E9;
     --muted: #9AA4A6;
     --link: #93BFC9;
+    --accent: #66D9E8;
     --rule: #2E3739;
   }
 }
@@ -55,6 +57,7 @@ nav a:hover, nav a[aria-current] { color: var(--link); }
 .masthead img { width: 82px; height: 82px; border-radius: 3px; margin-top: .35rem; }
 
 /* content */
+.lead { font-size: 1.35rem; font-weight: 700; line-height: 1.35; color: var(--accent); text-wrap: balance; }
 p { margin: 0 0 1rem; }
 h2 { margin: 2.6rem 0 1.15rem; font-size: 1.3rem; font-weight: 700; line-height: 1.25; }
 h3 { margin: 1.6rem 0 .8rem; font-size: 1rem; font-weight: 700; }
@@ -64,9 +67,9 @@ li { margin-bottom: .5rem; }
 ul.pubs li { margin-bottom: .7rem; }
 .date { color: var(--muted); }
 .venue { font-style: italic; }
-.work p { margin-bottom: 1.75rem; }
+.work p { margin-bottom: 1.25rem; }
 .work p:last-child { margin-bottom: 0; }
-.work p > b:first-child { font-size: 1.05em; }
+.work p > b:first-child { font-size: 1.05em; color: var(--accent); }
 .work .date { white-space: nowrap; }
 blockquote {
   margin: 0 0 1rem; padding: 0 0 0 1rem;

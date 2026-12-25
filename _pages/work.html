@@ -1,0 +1,66 @@
+---
+layout: default
+title: "Work"
+permalink: /work/
+description: "Each project behind the claims on the home page, with its numbers and sources."
+---
+
+<h1>Work</h1>
+
+<p>Each project behind the home page, with its numbers and sources, newest first.</p>
+
+<section class="work" id="work">
+  <p><b>OpenThai 2.x ASR</b> <span class="date">(2026)</span> &mdash; <a href="https://huggingface.co/iapp/OpenThai2.1-ASR-Streaming-20261202">Streaming Thai speech recognition</a> on NVIDIA Nemotron, now at 2.1, co-built with my OpenThai Lab from 12,373 hours of Thai speech. At 560&nbsp;ms latency it makes 27% fewer errors than Typhoon ASR on FLEURS (8.23 against 11.28 CER), and one H100 keeps up with about 24 live streams per process. The series also has <a href="https://huggingface.co/iapp/OpenThai2.1-ASR-Offline-20261212">Offline</a> and <a href="https://huggingface.co/iapp/OpenThai2.1-ASR-Edge-20261205">Edge</a> models.</p>
+
+  <p><b>NLP Core Lite</b> <span class="date">(2026)</span> &mdash; One 26.5M-parameter model for the core Thai NLP tasks: sentences, clauses, words, parts of speech, dependency and constituency trees, and named entities. On one CPU core it beats the best other tool on sentences, words, parts of speech, and dependency trees, and runs 14 to 69 times as fast. The <a href="https://huggingface.co/iapp/OpenThai2.0-NLP-Core-Lite">model</a> and the <a href="https://huggingface.co/datasets/iapp/OpenThai2.0-NLP-Core-Benchmark">benchmark</a> are open.</p>
+
+  <p><b>OpenThai 2.x OCR</b> <span class="date">(2026)</span> &mdash; Open-weight Thai document readers, co-built with my OpenThai Lab and now at 2.2. <a href="https://huggingface.co/iapp/OpenThai2.2-OCR-Markdown-20261127">OCR-Markdown</a> (0.63B) scores 95.0 on Thai document tables against 91.6 for Typhoon OCR 2B, a model three times its size, and version 2.0 drew more than 9,400 downloads in its first five days. <a href="https://huggingface.co/iapp/OpenThai2.2-OCR-Text-20261127">OCR-Text</a> is a 2M-parameter model that runs on a CPU at 0.39 seconds a page; <a href="https://huggingface.co/iapp/OpenThai2.2-OCR-Text-20261127/tree/v2.0.0">version 2.0</a> already beat Google Cloud Vision on printed text, 87.8 against 83.6.</p>
+
+  <p><b>LATTE-WordSeg-Lite</b> <span class="date">(2026)</span> &mdash; My doctoral word segmenter, <a href="https://www.jstage.jst.go.jp/article/jnlp/30/2/30_456/_article">LATTE</a>, rebuilt to run on a CPU. At 1.17M parameters it gives compounds, words, and morphemes in one pass, and it learnt only from data licensed for commercial use. On seven Thai test sets rebuilt from pinned sources, it has the highest average word F1 of the twelve segmenters compared, and on one CPU thread it runs 23 times as fast as DeepCut. There is a <a href="https://arxiv.org/abs/2611.21300">paper</a>, and the <a href="https://huggingface.co/iapp/OpenThai2.0-LATTE-WordSeg-Lite">model</a> and the <a href="https://huggingface.co/datasets/iapp/OpenThai2.0-WordSeg-Benchmark">benchmark</a> are open.</p>
+
+  <p><b>TAI Sovereign AI</b> <span class="date">(2026)</span> &mdash; I led the AI team for Thai Aviation Industries&rsquo; sovereign AI platform, and planned and designed the whole offline system on iApp&rsquo;s Chinda 3 platform. We worked with the development team on TAI&rsquo;s specialised apps, through delivery and acceptance.</p>
+
+  <p><b>KBEasyReach</b> <span class="date">(2026)</span> &mdash; My own app: a one-handed Thai keyboard for iPhone whose keys slide to your thumb, optimized for iPhone Duo. It is free on the <a href="https://apps.apple.com/app/kbeasyreach/id6829412581">App Store</a>, and what you type stays on your iPhone. I publish my own apps as Sadao, at <a href="https://sadao.io">sadao.io</a>.</p>
+
+  <p><b>OpenThai 2.0 Legal</b> <span class="date">(2026)</span> &mdash; I led OpenThai 2.0 Legal, an open-weight Thai legal language model we built with NVIDIA, BDI, and AIEAT on Nemotron-3-Nano-30B. Legal Thai is formal, precise, and badly served by general models; this one is free to <a href="https://huggingface.co/iapp/openthai2.0-legal-thaillm-nemotron-3-nano-30b-a3b">download and run</a>, and it was <a href="https://www.thansettakij.com/technology/ai/669542">selected for TH-AI Passport</a>, the national AI programme targeting five million Thais.</p>
+
+  <p><b>CIBbot</b> <span class="date">(2026)</span> &mdash; I led CIBbot, a legal-advice and incident-reporting assistant we built for the Royal Thai Police's Central Investigation Bureau. It runs fully air-gapped over seven bureau archives and answers with 96.6% retrieval accuracy on a 208-item legal evaluation. It was <a href="https://mgronline.com/crime/detail/9690000058583">launched at CIB headquarters</a> with the National Research Council, and you can <a href="https://cib.go.th/CIBbot">try it</a>.</p>
+
+  <p><b>open.iapp.co.th and openthai.ai</b> <span class="date">(2026)</span> &mdash; I led <a href="https://open.iapp.co.th">open.iapp.co.th</a>, which gives iApp's models away under Apache-2.0, including Chinda LLM 4B, ChindaMT, and the ChindaTTS voices. The OpenThai 2.x family lives on <a href="https://openthai.ai">openthai.ai</a>, launched with AIEAT: sixteen open models from 1M to 72B parameters, from LLMs to OCR and speech.</p>
+
+  <p><b>ThaiLLM</b> <span class="date">(2025&ndash;)</span> &mdash; I contribute vLLM and TensorRT-LLM serving benchmarks on H100 to <a href="https://thaillm.or.th">Thailand's national 8B and 30B model programme</a>, and consult informally on its inference serving.</p>
+
+  <p><b>OpenThaiGPT 1.6 &amp; R1</b> <span class="date">(2025)</span> &mdash; Thai-centric reasoning models I contributed to as part of the team. R1 is built on DeepSeek-R1-Distill-32B and beats DeepSeek-R1-70B on Thai reasoning benchmarks at half the size: 56.7 against 33.3 on AIME24-TH. There is a <a href="https://arxiv.org/abs/2504.01789">paper</a>, and the weights are public: <a href="https://huggingface.co/openthaigpt/openthaigpt-1.6-72b-instruct">1.6-72B</a>, <a href="https://huggingface.co/openthaigpt/openthaigpt-r1-32b-instruct">R1-32B</a>.</p>
+
+  <p><b>Certified biometric liveness</b> <span class="date">(2024)</span> &mdash; I led our dual-stage face anti-spoofing work, which passed iBeta Level&nbsp;1 Presentation Attack Detection testing with a 0% attack presentation classification error rate. We have since extended it to passive deepfake screening for banking.</p>
+
+</section>
+
+<hr>
+
+<section id="news">
+  <h2>News</h2>
+  <ul class="news">
+    <li><span class="date">Dec 2026</span> &mdash; My own apps now have a home at <a href="https://sadao.io">sadao.io</a>, starting with <a href="https://sadao.io/kbeasyreach/">KBEasyReach</a>, a one-handed Thai keyboard for iPhone.</li>
+    <li><span class="date">Dec 2026</span> &mdash; Released <a href="https://huggingface.co/iapp/OpenThai2.0-NLP-Core-Lite">NLP Core Lite</a>, seven core Thai NLP tasks in one model on a CPU, with an <a href="https://huggingface.co/datasets/iapp/OpenThai2.0-NLP-Core-Benchmark">open benchmark</a>.</li>
+    <li><span class="date">Dec 2026</span> &mdash; Spoke at <strong>KU CS TechTalk #1</strong>, Kasetsart University, on &ldquo;AI in Action: Real-World Applications of Thai AI in Industry&rdquo;.</li>
+    <li><span class="date">2026</span> &mdash; <strong>Matichon</strong> <a href="https://www.matichon.co.th/lifestyle/tech/news_5990838">interviewed me about REA</a>, a tool that lets AI take software apart, and what it means for developers.</li>
+    <li><span class="date">Nov 2026</span> &mdash; Released <a href="https://huggingface.co/iapp/OpenThai2.0-LATTE-WordSeg-Lite">LATTE-WordSeg-Lite</a>, Thai word segmentation on a CPU, with a <a href="https://arxiv.org/abs/2611.21300">paper</a> and an <a href="https://huggingface.co/datasets/iapp/OpenThai2.0-WordSeg-Benchmark">open benchmark</a> that scores twelve Thai segmenters under one protocol.</li>
+    <li><span class="date">Nov 2026</span> &mdash; Released <a href="https://huggingface.co/iapp/OpenThai2.0-OCR-Markdown">OpenThai 2.0 OCR-Markdown</a>, <a href="https://huggingface.co/iapp/OpenThai2.0-OCR-Text">OCR-Text</a>, and <a href="https://huggingface.co/iapp/OpenThai2.0-ASR-Streaming">ASR-Streaming</a> open-weight: Thai document reading and real-time Thai speech recognition. The ASR launch was <a href="https://www.thansettakij.com/technology/ai/673706">covered by Thansettakij</a>.</li>
+    <li><span class="date">Sep 2026</span> &mdash; Co-built <a href="https://huggingface.co/iapp/OpenThai-SystemOne">OpenThai SystemOne</a>, a 0.8B Thai decision model that scores answer options instead of writing text. NECTEC later built <a href="https://huggingface.co/nectec/pathumma-crossborder-guardrail">its own guardrail</a> on top of it.</li>
+    <li><span class="date">Sep 2026</span> &mdash; <a href="https://iapp.co.th/blog/chindamt-launch">ChindaMT is now hosted as a translation service</a>, alongside open 4B, 2B, and 0.8B models. Its paper was <a href="https://arxiv.org/abs/2609.34770">accepted at AACL-IJCNLP 2026</a>, main conference.</li>
+    <li><span class="date">Sep 2026</span> &mdash; OpenThai 2.0 Legal <a href="https://www.thansettakij.com/technology/ai/669542">went live on TH-AI Passport</a>, the Ministry of Digital Economy and Society&rsquo;s national AI programme, on its AiPASS platform.</li>
+    <li><span class="date">Sep 2026</span> &mdash; <a href="https://huggingface.co/iapp/openthai2.0-qwen3.8-27b">OpenThai 2.0 27B</a> released open-weight: a general-purpose Thai LLM on Qwen3.8-27B, beating its base on 14 of 16 benchmarks.</li>
+    <li><span class="date">Aug 2026</span> &mdash; Led the &ldquo;ThaiLLM into Actions&rdquo; workshop at BDI&rsquo;s <a href="https://bdi.or.th/news/thaillm-ai-sme-connect-the-dots-2026/">Connect the Dots 2026</a>, building AI services on Thailand&rsquo;s open LLMs. <a href="https://github.com/tchayintr/thaillm-into-actions">Slides and runnable code</a> are public.</li>
+    <li><span class="date">Jul 2026</span> &mdash; Tech Collective named iApp a <a href="https://techcollectivesea.com/2026/07/15/ai-startups-in-thailand/">top-five AI startup in Thailand</a>.</li>
+    <li><span class="date">Jul 2026</span> &mdash; We released <a href="https://huggingface.co/iapp/openthai2.0-legal-thaillm-nemotron-3-nano-30b-a3b">OpenThai 2.0 Legal</a> open-weight, built with NVIDIA, BDI, and AIEAT on Nemotron-3-Nano-30B.</li>
+    <li><span class="date">Jun 2026</span> &mdash; <a href="https://mgronline.com/crime/detail/9690000058583">CIBbot launched</a> at CIB headquarters with the Royal Thai Police and the National Research Council.</li>
+    <li><span class="date">May 2026</span> &mdash; <a href="https://open.iapp.co.th/models/chindamt/">ChindaMT</a> released: instruction-following Thai&ndash;English translation, open-weight.</li>
+    <li><span class="date">Dec 2025</span> &mdash; <a href="https://arxiv.org/abs/2512.19455">SiamGPT</a> preprint: quality-first fine-tuning for stable Thai text generation.</li>
+    <li><span class="date">Sep 2025</span> &mdash; <a href="https://apps.apple.com/th/app/iapp-chindago/id6749865815">ChindaGo</a> shipped: any open-weight LLM running fully on-device on iOS.</li>
+    <li><span class="date">Jun 2025</span> &mdash; Promoted to Chief AI Officer at iApp.</li>
+    <li><span class="date">May 2025</span> &mdash; Co-authored <a href="https://www.etda.or.th/getattachment/newsevents/pr-news/news-standard/OCR/20250529_PRD-OCR_V02.pdf.aspx">Thailand's national OCR performance-testing standard</a>, published by ETDA and drafted with NECTEC.</li>
+    <li><span class="date">Apr 2025</span> &mdash; The <a href="https://arxiv.org/abs/2504.01789">OpenThaiGPT 1.6 &amp; R1 paper</a> went up on arXiv.</li>
+    <li><span class="date">Mar 2025</span> &mdash; Chinda LLM 4B released under Apache-2.0 on <a href="https://open.iapp.co.th">open.iapp.co.th</a>.</li>
+  </ul>
+</section>

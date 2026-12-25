@@ -17,18 +17,20 @@ Models my team and I have released, free to download and run. They live on
   and morphemes in one pass, trained only on data licensed for commercial use. Highest average word F1 of twelve
   Thai segmenters on seven test sets, and 23 times as fast as DeepCut. CC BY-SA 4.0 model, Apache-2.0 code.
   [Weights](https://huggingface.co/iapp/OpenThai2.0-LATTE-WordSeg-Lite) · [Paper](https://arxiv.org/abs/2611.21300) · [Benchmark](https://huggingface.co/datasets/iapp/OpenThai2.0-WordSeg-Benchmark)
-- **OpenThai 2.0 ASR-Streaming** — real-time Thai speech recognition on NVIDIA Nemotron (0.6B),
-  with latency settable from 80 ms, OpenMDW-1.1. 25% fewer errors than Typhoon ASR on FLEURS
-  (8.47 vs 11.28 CER). [Weights](https://huggingface.co/iapp/OpenThai2.0-ASR-Streaming)
-- **OpenThai 2.0 OCR-Markdown** — reads Thai document pages into Markdown, tables included, on
-  NVIDIA Nemotron Parse (0.63B), OpenMDW-1.1. Scores 95.2 on Thai document tables against 91.6
-  for Typhoon OCR 2B. [Weights](https://huggingface.co/iapp/OpenThai2.0-OCR-Markdown)
-- **OpenThai 2.0 OCR-Text** — a 1M-parameter (about 4 MB) Thai OCR that runs on a CPU at 0.39 s
-  a page and beats Google Cloud Vision on printed Thai (87.8 vs 83.6). Apache-2.0.
-  [Weights](https://huggingface.co/iapp/OpenThai2.0-OCR-Text)
+- **OpenThai 2.1 ASR-Streaming** — real-time Thai speech recognition on NVIDIA Nemotron (0.6B),
+  with latency settable from 80 ms, OpenThai Community License. 27% fewer errors than Typhoon ASR on FLEURS
+  (8.23 vs 11.28 CER). [Weights](https://huggingface.co/iapp/OpenThai2.1-ASR-Streaming-20261202) · also
+  [Offline](https://huggingface.co/iapp/OpenThai2.1-ASR-Offline-20261212) and
+  [Edge](https://huggingface.co/iapp/OpenThai2.1-ASR-Edge-20261205)
+- **OpenThai 2.2 OCR-Markdown** — reads Thai document pages into Markdown, tables included, on
+  NVIDIA Nemotron Parse (0.63B), OpenMDW-1.1. Scores 95.0 on Thai document tables against 91.6
+  for Typhoon OCR 2B. [Weights](https://huggingface.co/iapp/OpenThai2.2-OCR-Markdown-20261127)
+- **OpenThai 2.2 OCR-Text** — a 2M-parameter (about 8 MB) Thai OCR that runs on a CPU at 0.39 s
+  a page and beats Typhoon OCR 0.8B on printed Thai and English (88.2 vs 85.1). Apache-2.0.
+  [Weights](https://huggingface.co/iapp/OpenThai2.2-OCR-Text-20261127)
 - **OpenThai SystemOne** — a 0.8B Thai decision model that scores answer options instead of
-  writing text, for routing and guardrails. Apache-2.0; NECTEC has fine-tuned it into a
-  [guardrail model](https://huggingface.co/nectec/pathumma-crossborder-guardrail).
+  writing text, for routing and guardrails. Apache-2.0; NECTEC later built
+  [its own guardrail](https://huggingface.co/nectec/pathumma-crossborder-guardrail) on top of it.
   [Weights](https://huggingface.co/iapp/OpenThai-SystemOne)
 - **OpenThai 2.0 27B** — general-purpose Thai LLM on Qwen3.8-27B, Apache-2.0. Beats its base on 14 of
   16 benchmarks; Thai document reading error falls 66% (0.126 vs 0.370 CER).
